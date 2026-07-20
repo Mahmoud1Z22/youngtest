@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="lang-ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youngoobot Academy — أكاديمية يونغوبوت | Robotics &amp; AI for Kids</title>
+<meta name="description" content="Youngoobot Academy teaches kids robotics, programming and AI through hands-on, playful lessons. أكاديمية يونغوبوت لتعليم الأطفال الروبوتات والبرمجة والذكاء الاصطناعي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+<a href="#main" class="skip-link" data-lang="ar">تخطَّ إلى المحتوى</a>
+<a href="#main" class="skip-link" data-lang="en">Skip to content</a>
+
+<!-- ============================================================
+     Header
+     ============================================================ -->
+<header id="top" class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Youngoobot Academy — Home">
+      <span class="brand-logo-slot">
+        <img src="assets/images/logo.png" alt="Youngoobot Academy" width="955" height="261">
+      </span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Primary">
+      <ul>
+        <li><a href="#hero" data-lang="ar">الرئيسية</a><a href="#hero" data-lang="en">Home</a></li>
+        <li><a href="#about" data-lang="ar">من نحن</a><a href="#about" data-lang="en">About</a></li>
+        <li><a href="#programs" data-lang="ar">البرامج</a><a href="#programs" data-lang="en">Programs</a></li>
+        <li><a href="#robots" data-lang="ar">الروبوتات</a><a href="#robots" data-lang="en">Robots</a></li>
+        <li><a href="#journey" data-lang="ar">كيف نعمل</a><a href="#journey" data-lang="en">How it Works</a></li>
+        <li><a href="#contact" data-lang="ar">تواصل معنا</a><a href="#contact" data-lang="en">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" data-lang-btn="ar">AR</button>
+        <button type="button" data-lang-btn="en">EN</button>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/970592323535" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.1h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.14.82.84-3.06-.2-.32a8.15 8.15 0 0 1-1.26-4.3c0-4.52 3.68-8.2 8.27-8.2 2.21 0 4.28.86 5.84 2.42a8.14 8.14 0 0 1 2.42 5.79c0 4.52-3.69 8.18-8.27 8.18Zm4.52-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.87.85-.87 2.08s.89 2.41 1.02 2.58c.12.16 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+        <span class="btn-label" data-lang="ar">واتساب</span>
+        <span class="btn-label" data-lang="en">WhatsApp</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Deliberately a sibling of <header>, not nested inside it: .site-header uses
+     backdrop-filter, which creates a new containing block for position:fixed
+     descendants and would collapse this panel to the header's own height. -->
+<nav class="nav-mobile" aria-label="Mobile">
+  <ul>
+    <li><a href="#hero" data-lang="ar">الرئيسية</a><a href="#hero" data-lang="en">Home</a></li>
+    <li><a href="#about" data-lang="ar">من نحن</a><a href="#about" data-lang="en">About</a></li>
+    <li><a href="#programs" data-lang="ar">البرامج</a><a href="#programs" data-lang="en">Programs</a></li>
+    <li><a href="#robots" data-lang="ar">الروبوتات</a><a href="#robots" data-lang="en">Robots</a></li>
+    <li><a href="#journey" data-lang="ar">كيف نعمل</a><a href="#journey" data-lang="en">How it Works</a></li>
+    <li><a href="#contact" data-lang="ar">تواصل معنا</a><a href="#contact" data-lang="en">Contact</a></li>
+  </ul>
+  <a class="btn btn-primary btn-block" href="https://wa.me/970592323535" target="_blank" rel="noopener">
+    <span data-lang="ar">تواصل عبر واتساب</span><span data-lang="en">Chat on WhatsApp</span>
+  </a>
+</nav>
+
+<main id="main">
+
+<!-- ============================================================
+     Hero
+     ============================================================ -->
+<section id="hero" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow hero-eyebrow">
+        <span data-lang="ar">الذكاء الاصطناعي • الروبوتات • البرمجة — لعمر <span class="num">6–14</span> سنة</span>
+        <span data-lang="en">AI • Robotics • Code — for Ages 6–14</span>
+      </span>
+
+      <h1 class="hero-title" data-lang="ar">ابنِ. برمج. <span class="highlight">ابتكر.</span></h1>
+      <h1 class="hero-title" data-lang="en">Build. Code. <span class="highlight">Become an Innovator.</span></h1>
+
+      <p class="hero-sub" data-lang="ar">اكتشف القدرات الهائلة للذكاء الاصطناعي من خلال دروس إبداعية وممتعة وعملية وتفاعلية مصممة خصيصًا للصغار. انطلق في عالم الروبوتات والبرمجة، واصنع فنًا وموسيقى وقصصًا نابضة بالحياة، كل ذلك مع الذكاء الاصطناعي كرفيقك المُلهم في مغامرة التعلم.</p>
+      <p class="hero-sub" data-lang="en">Discover the amazing power of artificial intelligence through fun, hands-on, interactive lessons designed just for kids. Dive into robotics and programming, create art, music and living stories — with AI as your inspiring companion on the learning adventure.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-whatsapp btn-lg" href="https://wa.me/970592323535" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.1h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.14.82.84-3.06-.2-.32a8.15 8.15 0 0 1-1.26-4.3c0-4.52 3.68-8.2 8.27-8.2 2.21 0 4.28.86 5.84 2.42a8.14 8.14 0 0 1 2.42 5.79c0 4.52-3.69 8.18-8.27 8.18Zm4.52-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.87.85-.87 2.08s.89 2.41 1.02 2.58c.12.16 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+          <span data-lang="ar">تواصل عبر واتساب</span><span data-lang="en">Chat on WhatsApp</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="tel:0592323535">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          <span data-lang="ar">اتصل بنا</span><span data-lang="en">Call Us</span>
+        </a>
+      </div>
+
+      <ul class="hero-trust">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-lang="ar">الأعمار <span class="num">6–14</span> سنة</span><span data-lang="en">Ages 6–14</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-lang="ar">مجموعات صغيرة</span><span data-lang="en">Small class sizes</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-lang="ar">روبوتات حقيقية نبنيها معًا</span><span data-lang="en">Real robots you build</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-badge-launch">
+        <span class="dot" aria-hidden="true"></span>
+        <span data-lang="ar">التسجيل يفتح قريبًا</span><span data-lang="en">Enrollment opening soon</span>
+      </div>
+      <span class="deco-shape deco-1" aria-hidden="true"></span>
+      <span class="deco-shape deco-2" aria-hidden="true"></span>
+      <span class="deco-shape deco-3" aria-hidden="true"></span>
+
+      <svg viewBox="0 0 420 440" role="img" aria-label="Illustration of a friendly robot mascot">
+        <ellipse cx="210" cy="400" rx="130" ry="18" fill="#DCEEFF"/>
+        <g id="heroRobot">
+          <rect x="80" y="120" width="260" height="220" rx="46" fill="#1E9FE0"/>
+          <rect x="80" y="120" width="260" height="220" rx="46" fill="url(#robotShade)" opacity=".35"/>
+          <rect x="112" y="152" width="196" height="120" rx="30" fill="#0D3B66"/>
+          <g id="heroRobotEyes">
+            <circle cx="172" cy="212" r="17" fill="#EFF8FF"/>
+            <circle cx="248" cy="212" r="17" fill="#EFF8FF"/>
+          </g>
+          <path d="M180 250q30 20 60 0" stroke="#EFF8FF" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <rect x="60" y="196" width="24" height="70" rx="12" fill="#1483C4"/>
+          <rect x="336" y="196" width="24" height="70" rx="12" fill="#1483C4"/>
+          <circle cx="72" cy="231" r="14" fill="#FFD400"/>
+          <circle cx="348" cy="231" r="14" fill="#FFD400"/>
+          <rect x="150" y="300" width="120" height="46" rx="18" fill="#0D67A0"/>
+          <circle cx="180" cy="323" r="8" fill="#FFD400"/>
+          <circle cx="210" cy="323" r="8" fill="#EFF8FF"/>
+          <circle cx="240" cy="323" r="8" fill="#FFD400"/>
+          <g id="heroRobotAntenna">
+            <rect x="200" y="70" width="10" height="54" rx="5" fill="#0D3B66"/>
+            <circle id="heroRobotAntennaTip" cx="205" cy="64" r="16" fill="#FFD400"/>
+          </g>
+        </g>
+        <defs>
+          <linearGradient id="robotShade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Stats band
+     ============================================================ -->
+<section class="section-tight" data-reveal-container>
+  <div class="container">
+    <div class="stats-band">
+      <div class="stat-card reveal">
+        <div class="stat-num num" data-no-count>6–14</div>
+        <div class="stat-label" data-lang="ar">الأعمار المرحّب بها</div>
+        <div class="stat-label" data-lang="en">Ages welcome</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num" data-count="4">0</div>
+        <div class="stat-label" data-lang="ar">مسارات تعليمية</div>
+        <div class="stat-label" data-lang="en">Learning tracks</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num" data-count="100" data-suffix="%">0%</div>
+        <div class="stat-label" data-lang="ar">مشاريع عملية</div>
+        <div class="stat-label" data-lang="en">Hands-on projects</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num" data-no-count style="font-size:28px">AI</div>
+        <div class="stat-label" data-lang="ar">منهج مدعوم بالذكاء الاصطناعي</div>
+        <div class="stat-label" data-lang="en">Powered curriculum</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     About / Why us
+     ============================================================ -->
+<section id="about" class="section bg-surface">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">
+        <span data-lang="ar">لماذا يونغوبوت</span><span data-lang="en">Why Youngoobot</span>
+      </span>
+      <h2 class="section-title" data-lang="ar">تعليم يجمع بين المرح والابتكار الحقيقي</h2>
+      <h2 class="section-title" data-lang="en">Learning That's Playful — and Genuinely Innovative</h2>
+      <p class="section-sub" data-lang="ar">نصمم كل درس ليكون تجربة عملية وممتعة، يخرج فيها كل طفل بمهارة حقيقية ومشروع يفخر به.</p>
+      <p class="section-sub" data-lang="en">Every lesson is hands-on and fun by design — every child leaves with a real skill and a project they're proud of.</p>
+    </div>
+
+    <div class="grid-4" data-reveal-container>
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
+        </div>
+        <h3 class="feature-title" data-lang="ar">بناء روبوتات عملي</h3>
+        <h3 class="feature-title" data-lang="en">Hands-On Robot Building</h3>
+        <p class="feature-text" data-lang="ar">يصمم الأطفال ويبنون ويبرمجون سيارات روبوت حقيقية من الصفر — لا حاجة لخبرة سابقة.</p>
+        <p class="feature-text" data-lang="en">Kids design, build, and program real robot cars from scratch — no prior experience needed.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a5 5 0 0 0-5 5v2a5 5 0 0 0 10 0V7a5 5 0 0 0-5-5Z"/><path d="M8 14v2a4 4 0 0 0 8 0v-2M12 20v2"/></svg>
+        </div>
+        <h3 class="feature-title" data-lang="ar">منهج مدعوم بالذكاء الاصطناعي</h3>
+        <h3 class="feature-title" data-lang="en">AI-Powered Curriculum</h3>
+        <p class="feature-text" data-lang="ar">دروس تتكيف مع وتيرة كل طفل، مدعومة بأدوات ذكاء اصطناعي مناسبة لعمرهم.</p>
+        <p class="feature-text" data-lang="en">Lessons that adapt to every child's pace, powered by smart, age-appropriate AI tools.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg>
+        </div>
+        <h3 class="feature-title" data-lang="ar">برمجة إبداعية</h3>
+        <h3 class="feature-title" data-lang="en">Creative Coding</h3>
+        <p class="feature-text" data-lang="ar">من البرمجة بالمكعبات إلى الأكواد الحقيقية — يبتكر الأطفال ألعابًا وفنًا وموسيقى وقصصًا.</p>
+        <p class="feature-text" data-lang="en">From block-based logic to real code — kids create games, art, music and stories.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <h3 class="feature-title" data-lang="ar">بيئة آمنة وممتعة</h3>
+        <h3 class="feature-title" data-lang="en">Safe &amp; Fun Environment</h3>
+        <p class="feature-text" data-lang="ar">مجموعات صغيرة، مدربون معتمدون، ومنهج مبني بالكامل حول سلامة الطفل والمتعة.</p>
+        <p class="feature-text" data-lang="en">Small classes, certified instructors, and a curriculum built around child safety and fun.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Programs
+     ============================================================ -->
+<section id="programs" class="section">
+  <div class="container">
+    <div class="section-head centered">
+      <span class="eyebrow">
+        <span data-lang="ar">برامجنا</span><span data-lang="en">Our Programs</span>
+      </span>
+      <h2 class="section-title" data-lang="ar">مسار تعليمي لكل عمر واهتمام</h2>
+      <h2 class="section-title" data-lang="en">A Learning Track for Every Age &amp; Interest</h2>
+      <p class="section-sub" data-lang="ar">من أول لمسة على الروبوت إلى بناء المشاريع الإبداعية بالذكاء الاصطناعي.</p>
+      <p class="section-sub" data-lang="en">From a child's first robot to creative AI-powered projects.</p>
+    </div>
+
+    <div class="grid-4" data-reveal-container>
+      <div class="program-card reveal">
+        <span class="program-age" data-lang="ar"><span class="num">6–8</span> سنوات</span>
+        <span class="program-age" data-lang="en">Ages 6–8</span>
+        <div class="program-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+        </div>
+        <h3 class="program-title" data-lang="ar">مستكشفو الروبوت</h3>
+        <h3 class="program-title" data-lang="en">Robo Explorers</h3>
+        <p class="program-text" data-lang="ar">الخطوات الأولى في عالم الروبوتات ببرمجة السحب والإفلات وروبوتات بأجهزة استشعار بسيطة.</p>
+        <p class="program-text" data-lang="en">First steps into robotics with drag-and-drop programming and simple sensor robots.</p>
+        <div class="program-tags">
+          <span class="tag" data-lang="ar">برمجة بالمكعبات</span><span class="tag" data-lang="en">Block coding</span>
+          <span class="tag" data-lang="ar">أجهزة استشعار</span><span class="tag" data-lang="en">Sensors</span>
+          <span class="tag" data-lang="ar">عمل جماعي</span><span class="tag" data-lang="en">Teamwork</span>
+        </div>
+      </div>
+
+      <div class="program-card reveal">
+        <span class="program-age" data-lang="ar"><span class="num">8–11</span> سنة</span>
+        <span class="program-age" data-lang="en">Ages 8–11</span>
+        <div class="program-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="8" rx="2"/><circle cx="7.5" cy="19" r="1.6"/><circle cx="16.5" cy="19" r="1.6"/><path d="M7 11V8a5 5 0 0 1 10 0v3"/></svg>
+        </div>
+        <h3 class="program-title" data-lang="ar">بناة الروبوتات</h3>
+        <h3 class="program-title" data-lang="en">Robot Builders</h3>
+        <p class="program-text" data-lang="ar">تصميم وتجميع وبرمجة سيارات روبوت حقيقية — محركات وعجلات وميكانيكا.</p>
+        <p class="program-text" data-lang="en">Design, assemble and program real robot cars — motors, wheels and mechanics included.</p>
+        <div class="program-tags">
+          <span class="tag" data-lang="ar">سيارات روبوت</span><span class="tag" data-lang="en">Robot cars</span>
+          <span class="tag" data-lang="ar">محركات</span><span class="tag" data-lang="en">Motors</span>
+          <span class="tag" data-lang="ar">إلكترونيات</span><span class="tag" data-lang="en">Electronics</span>
+        </div>
+      </div>
+
+      <div class="program-card reveal">
+        <span class="program-age" data-lang="ar"><span class="num">10–13</span> سنة</span>
+        <span class="program-age" data-lang="en">Ages 10–13</span>
+        <div class="program-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg>
+        </div>
+        <h3 class="program-title" data-lang="ar">مستكشفو الذكاء الاصطناعي</h3>
+        <h3 class="program-title" data-lang="en">AI &amp; Code Explorers</h3>
+        <p class="program-text" data-lang="ar">الانتقال إلى لغات برمجة حقيقية واستكشاف كيفية عمل الذكاء الاصطناعي.</p>
+        <p class="program-text" data-lang="en">Move into real programming languages and explore how artificial intelligence works.</p>
+        <div class="program-tags">
+          <span class="tag">Python</span>
+          <span class="tag" data-lang="ar">أساسيات الذكاء الاصطناعي</span><span class="tag" data-lang="en">AI basics</span>
+          <span class="tag" data-lang="ar">تفكير منطقي</span><span class="tag" data-lang="en">Logic</span>
+        </div>
+      </div>
+
+      <div class="program-card reveal">
+        <span class="program-age" data-lang="ar"><span class="num">11–14</span> سنة</span>
+        <span class="program-age" data-lang="en">Ages 11–14</span>
+        <div class="program-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <h3 class="program-title" data-lang="ar">استوديو التقنية الإبداعية</h3>
+        <h3 class="program-title" data-lang="en">Creative Tech Studio</h3>
+        <p class="program-text" data-lang="ar">استخدام البرمجة والذكاء الاصطناعي لصنع موسيقى وفن رقمي وحركات وقصص تفاعلية.</p>
+        <p class="program-text" data-lang="en">Use code and AI to create music, digital art, animation and interactive stories.</p>
+        <div class="program-tags">
+          <span class="tag" data-lang="ar">فن بالذكاء الاصطناعي</span><span class="tag" data-lang="en">AI art</span>
+          <span class="tag" data-lang="ar">موسيقى</span><span class="tag" data-lang="en">Music</span>
+          <span class="tag" data-lang="ar">سرد القصص</span><span class="tag" data-lang="en">Storytelling</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Robots showcase
+     ============================================================ -->
+<section id="robots" class="section bg-surface robots-showcase">
+  <div class="container">
+    <div class="section-head centered">
+      <span class="eyebrow">
+        <span data-lang="ar">تعرّف على الروبوتات</span><span data-lang="en">Meet the Robots</span>
+      </span>
+      <h2 class="section-title" data-lang="ar">ابنِه. برمجه. وشاهده ينبض بالحياة.</h2>
+      <h2 class="section-title" data-lang="en">Build It. Code It. Watch It Come to Life.</h2>
+      <p class="section-sub" data-lang="ar">كل طالب يغادر ومعه روبوت بناه وبرمجه بنفسه.</p>
+      <p class="section-sub" data-lang="en">Every student leaves with a robot they built and programmed themselves.</p>
+    </div>
+
+    <div class="robot-gallery" data-reveal-container>
+      <div class="robot-card reveal">
+        <svg class="robot-svg" viewBox="0 0 160 150" role="img" aria-label="Explorer robot car">
+          <ellipse cx="80" cy="132" rx="60" ry="8" fill="#DCEEFF"/>
+          <rect x="30" y="70" width="100" height="46" rx="16" fill="#1E9FE0"/>
+          <rect x="48" y="46" width="64" height="34" rx="14" fill="#0D3B66"/>
+          <circle cx="68" cy="63" r="8" fill="#EFF8FF"/>
+          <circle cx="92" cy="63" r="8" fill="#EFF8FF"/>
+          <circle cx="45" cy="116" r="14" fill="#0D3B66"/>
+          <circle cx="115" cy="116" r="14" fill="#0D3B66"/>
+          <circle cx="45" cy="116" r="6" fill="#FFD400"/>
+          <circle cx="115" cy="116" r="6" fill="#FFD400"/>
+          <rect x="76" y="30" width="8" height="18" rx="4" fill="#0D3B66"/>
+          <circle cx="80" cy="26" r="8" fill="#FFD400"/>
+        </svg>
+        <h3 data-lang="ar">روبوت المستكشف</h3><h3 data-lang="en">Explorer Bot</h3>
+        <p data-lang="ar">سيارة روبوت مزودة بأجهزة استشعار تتنقل عبر المتاهات وتتجنب العوائق — أول روبوت يبنيه كل طالب.</p>
+        <p data-lang="en">A sensor-equipped robot car that navigates mazes and avoids obstacles — the first robot every student builds.</p>
+      </div>
+
+      <div class="robot-card reveal">
+        <svg class="robot-svg" viewBox="0 0 160 150" role="img" aria-label="Racer robot car">
+          <ellipse cx="80" cy="132" rx="60" ry="8" fill="#FFF1B8"/>
+          <path d="M25 100 L45 62 H115 L135 100 Z" fill="#FFD400"/>
+          <rect x="55" y="70" width="50" height="26" rx="10" fill="#0D3B66"/>
+          <circle cx="70" cy="83" r="6" fill="#EFF8FF"/>
+          <circle cx="90" cy="83" r="6" fill="#EFF8FF"/>
+          <circle cx="42" cy="112" r="15" fill="#122238"/>
+          <circle cx="118" cy="112" r="15" fill="#122238"/>
+          <circle cx="42" cy="112" r="6" fill="#1E9FE0"/>
+          <circle cx="118" cy="112" r="6" fill="#1E9FE0"/>
+          <path d="M45 62 L38 42 M115 62 L122 42" stroke="#0D3B66" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+        <h3 data-lang="ar">روبوت السباق</h3><h3 data-lang="en">Racer Bot</h3>
+        <p data-lang="ar">سيارة روبوت مضبوطة للسرعة يبرمجها الطلاب للسباق والانعطاف والمنافسة في تحديات ودية.</p>
+        <p data-lang="en">A speed-tuned robot car students program to race, turn, and compete in friendly challenges.</p>
+      </div>
+
+      <div class="robot-card reveal">
+        <svg class="robot-svg" viewBox="0 0 160 150" role="img" aria-label="Melody robot">
+          <ellipse cx="80" cy="132" rx="55" ry="8" fill="#E9F9EF"/>
+          <circle cx="80" cy="86" r="46" fill="#39A8F0"/>
+          <circle cx="65" cy="82" r="9" fill="#0D3B66"/>
+          <circle cx="95" cy="82" r="9" fill="#0D3B66"/>
+          <circle cx="65" cy="82" r="3" fill="#fff"/>
+          <circle cx="95" cy="82" r="3" fill="#fff"/>
+          <path d="M62 102q18 14 36 0" stroke="#0D3B66" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <path d="M118 60q10-6 10 6t-10 6" stroke="#FFD400" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <circle cx="80" cy="34" r="7" fill="#FFD400"/>
+          <rect x="77" y="40" width="6" height="16" rx="3" fill="#0D3B66"/>
+        </svg>
+        <h3 data-lang="ar">روبوت الألحان</h3><h3 data-lang="en">Melody Bot</h3>
+        <p data-lang="ar">روبوت إبداعي يضيء ويعزف الموسيقى — حيث تلتقي الروبوتات بالفن.</p>
+        <p data-lang="en">A creative robot that lights up and plays music — where robotics meets art.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     How it works / Journey
+     ============================================================ -->
+<section id="journey" class="section">
+  <div class="container">
+    <div class="section-head centered">
+      <span class="eyebrow">
+        <span data-lang="ar">رحلة التعلم</span><span data-lang="en">The Learning Journey</span>
+      </span>
+      <h2 class="section-title" data-lang="ar">كيف تسير رحلة كل طفل معنا</h2>
+      <h2 class="section-title" data-lang="en">How Every Child's Journey Works</h2>
+    </div>
+
+    <div class="journey" data-reveal-container>
+      <div class="journey-step reveal">
+        <div class="journey-num">1</div>
+        <h3 class="journey-title" data-lang="ar">استكشف</h3><h3 class="journey-title" data-lang="en">Explore</h3>
+        <p class="journey-text" data-lang="ar">يكتشف الأطفال عالم الروبوتات والذكاء الاصطناعي من خلال تحديات ممتعة وموجهة.</p>
+        <p class="journey-text" data-lang="en">Kids discover robotics &amp; AI through playful, guided challenges.</p>
+      </div>
+      <div class="journey-step reveal">
+        <div class="journey-num">2</div>
+        <h3 class="journey-title" data-lang="ar">ابنِ</h3><h3 class="journey-title" data-lang="en">Build</h3>
+        <p class="journey-text" data-lang="ar">يصممون ويجمعون روبوتهم الخاص، قطعة تلو الأخرى.</p>
+        <p class="journey-text" data-lang="en">They design and assemble their own robot, piece by piece.</p>
+      </div>
+      <div class="journey-step reveal">
+        <div class="journey-num">3</div>
+        <h3 class="journey-title" data-lang="ar">برمج</h3><h3 class="journey-title" data-lang="en">Code</h3>
+        <p class="journey-text" data-lang="ar">برمجة خطوة بخطوة تبعث الحياة في روبوتهم.</p>
+        <p class="journey-text" data-lang="en">Step-by-step programming brings their robot to life.</p>
+      </div>
+      <div class="journey-step reveal">
+        <div class="journey-num">4</div>
+        <h3 class="journey-title" data-lang="ar">ابتكر وشارك</h3><h3 class="journey-title" data-lang="en">Create &amp; Share</h3>
+        <p class="journey-text" data-lang="ar">يعرض الطلاب روبوتهم ويشاركون ما صنعوه مع الجميع.</p>
+        <p class="journey-text" data-lang="en">Students showcase their robot and share what they built.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA band
+     ============================================================ -->
+<section class="section-tight">
+  <div class="container">
+    <div class="cta-band reveal" data-reveal-container>
+      <h2 data-lang="ar">هل أنت مستعد لبدء رحلة الابتكار لطفلك؟</h2>
+      <h2 data-lang="en">Ready to Start Your Child's Innovation Journey?</h2>
+      <p data-lang="ar">المقاعد في دفعاتنا القادمة محدودة. تواصل معنا اليوم لمعرفة المزيد أو لحجز مقعد.</p>
+      <p data-lang="en">Spots in our upcoming sessions are limited. Reach out today to learn more or reserve a seat.</p>
+      <div class="cta-actions">
+        <a class="btn btn-yellow btn-lg" href="https://wa.me/970592323535" target="_blank" rel="noopener">
+          <span data-lang="ar">تواصل عبر واتساب</span><span data-lang="en">Chat on WhatsApp</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="tel:0592323535">
+          <span data-lang="ar">اتصل بنا</span><span data-lang="en">Call Us</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Contact
+     ============================================================ -->
+<section id="contact" class="section bg-surface">
+  <div class="container">
+    <div class="section-head centered">
+      <span class="eyebrow">
+        <span data-lang="ar">تواصل معنا</span><span data-lang="en">Get in Touch</span>
+      </span>
+      <h2 class="section-title" data-lang="ar">يسعدنا التواصل معك</h2>
+      <h2 class="section-title" data-lang="en">We'd Love to Hear From You</h2>
+      <p class="section-sub" data-lang="ar">أسئلة حول البرامج أو الأعمار أو التسجيل؟ تواصل معنا — فريقنا يرد بسرعة.</p>
+      <p class="section-sub" data-lang="en">Questions about programs, ages, or enrollment? Reach out — our team responds fast.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info-card reveal" data-reveal-container>
+        <h3 data-lang="ar">معلومات التواصل</h3><h3 data-lang="en">Contact Info</h3>
+
+        <a class="contact-row" href="tel:0592323535">
+          <span class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span>
+          <span>
+            <span class="label" data-lang="ar">اتصل بنا</span><span class="label" data-lang="en">Call us</span>
+            <span class="value" style="display:block"><span class="num">0592 323 535</span></span>
+          </span>
+        </a>
+
+        <a class="contact-row" href="mailto:admin@youngoobot.ps">
+          <span class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>
+          <span>
+            <span class="label" data-lang="ar">راسلنا</span><span class="label" data-lang="en">Email us</span>
+            <span class="value" style="display:block">admin@youngoobot.ps</span>
+          </span>
+        </a>
+
+        <div class="contact-row">
+          <span class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span>
+            <span class="label" data-lang="ar">زورونا</span><span class="label" data-lang="en">Visit us</span>
+            <span class="value" data-lang="ar" style="display:block">البيرة - البالوع - دالاس سنتر - الطابق السادس</span>
+            <span class="value" data-lang="en" style="display:block">Al-Bireh — Al-Balou' — Dallas Center — 6th Floor</span>
+          </span>
+        </div>
+
+        <div class="contact-social">
+          <a href="https://wa.me/970592323535" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
+          </a>
+          <a href="mailto:admin@youngoobot.ps" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          </a>
+          <a href="tel:0592323535" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-card reveal" data-reveal-container>
+        <h3 data-lang="ar">أرسل لنا رسالة</h3><h3 data-lang="en">Send Us a Message</h3>
+        <p data-lang="ar">املأ النموذج وسيتواصل معك فريقنا خلال يوم عمل.</p>
+        <p data-lang="en">Fill out the form and our team will reach out within one business day.</p>
+
+        <form novalidate>
+          <div class="form-row two-col">
+            <div class="field">
+              <label for="parentName"><span data-lang="ar">اسم ولي الأمر</span><span data-lang="en">Parent's Name</span></label>
+              <input type="text" id="parentName" name="parentName" required
+                     placeholder="Full name" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="phone"><span data-lang="ar">رقم الهاتف</span><span data-lang="en">Phone Number</span></label>
+              <input type="tel" id="phone" name="phone" required placeholder="05X XXX XXXX" autocomplete="tel">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="childAge"><span data-lang="ar">عمر الطفل</span><span data-lang="en">Child's Age</span></label>
+              <input type="number" id="childAge" name="childAge" min="4" max="18" placeholder="8">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="message"><span data-lang="ar">رسالتك</span><span data-lang="en">Your Message</span></label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <span data-lang="ar">إرسال الرسالة</span><span data-lang="en">Send Message</span>
+          </button>
+          <p class="form-note" data-lang="ar">أو تواصل معنا مباشرة عبر واتساب لرد أسرع.</p>
+          <p class="form-note" data-lang="en">Or reach us directly on WhatsApp for a faster reply.</p>
+
+          <div class="form-success" role="status">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span data-lang="ar">شكرًا لك! سنتواصل معك قريبًا.</span>
+            <span data-lang="en">Thanks! We'll get back to you soon.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     Footer
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/images/logo.png" alt="Youngoobot Academy" width="955" height="261" class="footer-brand-logo">
+        </div>
+        <p class="footer-tagline" data-lang="ar">نُمكّن الجيل القادم من المبتكرين من خلال الروبوتات والبرمجة والذكاء الاصطناعي.</p>
+        <p class="footer-tagline" data-lang="en">Empowering the next generation of innovators through robotics, code, and AI.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-lang="ar">روابط سريعة</h4><h4 data-lang="en">Quick Links</h4>
+        <ul>
+          <li><a href="#hero" data-lang="ar">الرئيسية</a><a href="#hero" data-lang="en">Home</a></li>
+          <li><a href="#about" data-lang="ar">من نحن</a><a href="#about" data-lang="en">About</a></li>
+          <li><a href="#programs" data-lang="ar">البرامج</a><a href="#programs" data-lang="en">Programs</a></li>
+          <li><a href="#robots" data-lang="ar">الروبوتات</a><a href="#robots" data-lang="en">Robots</a></li>
+          <li><a href="#contact" data-lang="ar">تواصل معنا</a><a href="#contact" data-lang="en">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-lang="ar">البرامج</h4><h4 data-lang="en">Programs</h4>
+        <ul>
+          <li><a href="#programs" data-lang="ar">مستكشفو الروبوت</a><a href="#programs" data-lang="en">Robo Explorers</a></li>
+          <li><a href="#programs" data-lang="ar">بناة الروبوتات</a><a href="#programs" data-lang="en">Robot Builders</a></li>
+          <li><a href="#programs" data-lang="ar">مستكشفو الذكاء الاصطناعي</a><a href="#programs" data-lang="en">AI &amp; Code Explorers</a></li>
+          <li><a href="#programs" data-lang="ar">استوديو التقنية الإبداعية</a><a href="#programs" data-lang="en">Creative Tech Studio</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-lang="ar">تواصل معنا</h4><h4 data-lang="en">Contact</h4>
+        <ul>
+          <li><a href="tel:0592323535"><span class="num">0592 323 535</span></a></li>
+          <li><a href="mailto:admin@youngoobot.ps">admin@youngoobot.ps</a></li>
+          <li>
+            <span data-lang="ar">البيرة - البالوع - دالاس سنتر - الطابق السادس</span>
+            <span data-lang="en">Al-Bireh — Dallas Center — 6th Floor</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span data-lang="ar">© 2026 أكاديمية يونغوبوت. جميع الحقوق محفوظة.</span>
+      <span data-lang="en">© 2026 Youngoobot Academy. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-whatsapp" href="https://wa.me/970592323535" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span class="pulse-ring" aria-hidden="true"></span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.1h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.14.82.84-3.06-.2-.32a8.15 8.15 0 0 1-1.26-4.3c0-4.52 3.68-8.2 8.27-8.2 2.21 0 4.28.86 5.84 2.42a8.14 8.14 0 0 1 2.42 5.79c0 4.52-3.69 8.18-8.27 8.18Zm4.52-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.87.85-.87 2.08s.89 2.41 1.02 2.58c.12.16 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
